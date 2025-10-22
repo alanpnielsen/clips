@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Política de Privacidad · Clippy</title>
+  <style>
+    :root{--bg:#0f1418;--card:#151d23;--text:#e8eef2;--muted:#a8b6c2;--brand:#39c0ff;--ok:#32d296;--warn:#ffd166}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial,sans-serif;line-height:1.6}
+    .wrap{max-width:900px;margin:48px auto;padding:0 20px}
+    .header{display:flex;flex-wrap:wrap;align-items:center;gap:12px;justify-content:space-between;margin-bottom:18px}
+    h1{font-size:clamp(1.6rem,2.8vw,2.2rem);margin:0}
+    .lang{display:flex;align-items:center;gap:8px}
+    select{background:var(--card);color:var(--text);border:1px solid #213039;border-radius:10px;padding:10px 12px;outline:0}
+    .pill{display:inline-block;font-size:.82rem;color:#07283a;background:var(--brand);padding:3px 10px;border-radius:999px;margin-left:10px}
+    .card{background:var(--card);border:1px solid #20303a;border-radius:16px;padding:22px;margin:14px 0}
+    h2{font-size:1.15rem;margin:0 0 8px}
+    p,li{color:var(--muted)}
+    .note{border-left:4px solid var(--warn);padding:10px 12px;background:#1a2024;border-radius:8px;margin:10px 0}
+    a{color:var(--brand);text-decoration:none}
+    a:hover{text-decoration:underline}
+    footer{margin:26px 0 60px;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="header">
+      <h1 data-t="title">Política de Privacidad<span class="pill">Clippy</span></h1>
+      <div class="lang">
+        <label for="lang" class="muted" data-t="language">Idioma</label>
+        <select id="lang" aria-label="Language">
+          <option value="es" selected>Español</option>
+          <option value="en">English</option>
+          <option value="pt">Português</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="card">
+      <p class="muted" data-t="app_name"><b>App:</b> Clippy – Navegador, Player, Cast a TV</p>
+      <p class="muted" data-t="last_updated">Última actualización: 22 de octubre de 2025</p>
+      <p class="muted"><b>Email:</b> <a href="mailto:info@clippy.website">info@clippy.website</a></p>
+    </div>
+
+    <div class="card">
+      <h2 data-t="intro_h">Introducción</h2>
+      <p data-t="intro_p">
+        Esta Política explica cómo Clippy maneja información. Clippy prioriza el procesamiento local en tu dispositivo y
+        no requiere crear una cuenta. No vendemos tus datos ni recopilamos tu navegación o descargas.
+      </p>
+      <div class="note" data-t="note_local">
+        <b>Nota:</b> siempre que es posible, el procesamiento ocurre localmente en tu dispositivo.
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 data-t="data_h">Qué datos tratamos</h2>
+      <ul>
+        <li data-t="data_local_use">
+          <b>Uso local:</b> listas, favoritos, historial y ajustes se guardan <u>solo en tu dispositivo</u>.
+        </li>
+        <li data-t="data_cast">
+          <b>Conexión a TV (Cast/DLNA/AirPlay/Roku/WebOS):</b> se usan datos técnicos <u>efímeros</u> (p. ej. IP/identificadores de red) para conectar y controlar la reproducción.
+        </li>
+        <li data-t="data_ads">
+          <b>Publicidad:</b> AdMob y la mediación de Wortise (incl. redes asociadas como Ogury y otras) pueden recopilar identificadores del dispositivo/publicidad, datos de interacción con anuncios, información del dispositivo/APP, ubicación aproximada y medidas antifraude, según configuración/región.
+        </li>
+        <li data-t="data_analytics">
+          <b>Analítica (GA4):</b> métricas agregadas como número de usuarios, sesiones, ubicación aproximada, y datos de navegador/dispositivo; también eventos de uso para mejorar la app.
+        </li>
+        <li data-t="data_crash">
+          <b>Estabilidad (Crashlytics):</b> trazas de fallos y metadatos técnicos (p. ej. Installation IDs) para diagnosticar errores.
+        </li>
+      </ul>
+      <p data-t="no_sensitive">Clippy no recopila categorías sensibles (salud, biométricos, etc.).</p>
+    </div>
+
+    <div class="card">
+      <h2 data-t="legal_h">Base legal y finalidades</h2>
+      <ul>
+        <li data-t="legal_core"><b>Prestación del servicio:</b> ejecutar funciones esenciales (reproducir/detectar/castear).</li>
+        <li data-t="legal_analytics"><b>Interés legítimo / consentimiento:</b> analítica agregada y mejoras.</li>
+        <li data-t="legal_ads"><b>Consentimiento (según región):</b> publicidad personalizada o no personalizada; cumplimiento UMP/TCF cuando aplique.</li>
+        <li data-t="legal_fraud"><b>Prevención de fraude/seguridad:</b> proteger integridad de anuncios y redes.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2 data-t="permissions_h">Permisos del dispositivo</h2>
+      <ul>
+        <li data-t="perm_network"><b>Red/Internet:</b> acceder a sitios, reproducir y castear.</li>
+        <li data-t="perm_storage"><b>Almacenamiento:</b> importar/exportar listas, caché y configuraciones.</li>
+        <li data-t="perm_media"><b>Multimedia:</b> reproducir archivos locales compatibles.</li>
+      </ul>
+      <p class="muted" data-t="perm_note">Solicitamos permisos solo cuando son necesarios para la función que usás.</p>
+    </div>
+
+    <div class="card">
+      <h2 data-t="third_h">Terceros y transferencia</h2>
+      <ul>
+        <li data-t="third_cast">Tecnologías de transmisión: Google Cast (Chromecast), DLNA, AirPlay, Roku, WebOS.</li>
+        <li data-t="third_ads">Publicidad: Google AdMob y Wortise (mediación con múltiples redes como Ogury, entre otras).</li>
+        <li data-t="third_ga">Analítica: Google Analytics 4.</li>
+        <li data-t="third_crash">Estabilidad: Firebase Crashlytics.</li>
+        <li data-t="third_dns"><b>Proxy/DNS del usuario:</b> si configurás un DNS (ej. Cloudflare) o proxy propio, el tráfico se rige por la política de ese proveedor.</li>
+      </ul>
+      <p data-t="xfer">
+        Cuando los proveedores procesan datos fuera de tu país, aplican sus mecanismos de transferencia (p. ej., cláusulas contractuales estándar).
+      </p>
+    </div>
+
+    <div class="card">
+      <h2 data-t="retention_h">Retención y seguridad</h2>
+      <ul>
+        <li data-t="ret_local"><b>Local:</b> tu contenido (listas/favoritos/historial) permanece en tu dispositivo hasta que lo borres o desinstales.</li>
+        <li data-t="ret_metrics"><b>Métricas y fallos:</b> los servicios de terceros retienen datos el tiempo necesario para analítica agregada y diagnóstico (p. ej., Crashlytics típicamente ~90 días).</li>
+        <li data-t="sec_measures"><b>Seguridad:</b> aplicamos prácticas estándar; los SDK cifran datos en tránsito (TLS) cuando corresponde.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2 data-t="controls_h">Tus controles y derechos</h2>
+      <ul>
+        <li data-t="ctl_clear">Podés borrar caché/historial/listas desde la app.</li>
+        <li data-t="ctl_consent">En regiones aplicables, podés elegir anuncios personalizados/no personalizados mediante el diálogo de consentimiento.</li>
+        <li data-t="ctl_contact">Consultas de privacidad: <a href="mailto:info@clippy.website">info@clippy.website</a>.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2 data-t="kids_h">Menores</h2>
+      <p data-t="kids_p">Clippy no está dirigida a menores de 13 años (o edad equivalente en tu jurisdicción).</p>
+    </div>
+
+    <div class="card">
+      <h2 data-t="changes_h">Cambios a esta política</h2>
+      <p data-t="changes_p">Podemos actualizarla por mejoras o cambios legales y publicaremos la versión vigente con su fecha.</p>
+    </div>
+
+    <footer class="muted" data-t="footer">
+      Esta Política aplica a Clippy en tiendas oficiales. El uso de la app implica su aceptación. Datos de terceros (AdMob, Wortise y redes mediadas, Analytics, Crashlytics) pueden clasificarse como “recopilados y compartidos”, usados para publicidad y analítica, y tratados como “no vinculados” a tu identidad según la configuración del desarrollador y de los SDK.
+    </footer>
+  </div>
+
+  <script>
+    const T = {
+      es: {
+        title:"Política de Privacidad",
+        language:"Idioma",
+        app_name:"App: Clippy – Navegador, Player, Cast a TV",
+        last_updated:"Última actualización: 22 de octubre de 2025",
+        intro_h:"Introducción",
+        intro_p:"Esta Política explica cómo Clippy maneja información. Clippy prioriza el procesamiento local en tu dispositivo y no requiere crear una cuenta. No vendemos tus datos ni recopilamos tu navegación o descargas.",
+        note_local:"Nota: siempre que es posible, el procesamiento ocurre localmente en tu dispositivo.",
+        data_h:"Qué datos tratamos",
+        data_local_use:"Uso local: listas, favoritos, historial y ajustes se guardan solo en tu dispositivo.",
+        data_cast:"Conexión a TV (Cast/DLNA/AirPlay/Roku/WebOS): se usan datos técnicos efímeros (p. ej. IP/identificadores de red) para conectar y controlar la reproducción.",
+        data_ads:"Publicidad: AdMob y la mediación de Wortise (incl. redes como Ogury y otras) pueden recopilar identificadores del dispositivo/publicidad, datos de interacción con anuncios, información del dispositivo/APP, ubicación aproximada y medidas antifraude, según configuración y región.",
+        data_analytics:"Analítica (GA4): métricas agregadas como número de usuarios, sesiones, ubicación aproximada y datos de navegador/dispositivo; también eventos de uso para mejorar la app.",
+        data_crash:"Estabilidad (Crashlytics): trazas de fallos y metadatos técnicos (p. ej. Installation IDs) para diagnosticar errores.",
+        no_sensitive:"Clippy no recopila categorías sensibles (salud, biométricos, etc.).",
+        legal_h:"Base legal y finalidades",
+        legal_core:"Prestación del servicio: ejecutar funciones esenciales (reproducir/detectar/castear).",
+        legal_analytics:"Interés legítimo / consentimiento: analítica agregada y mejoras.",
+        legal_ads:"Consentimiento (según región): publicidad personalizada o no personalizada; cumplimiento UMP/TCF cuando aplique.",
+        legal_fraud:"Prevención de fraude/seguridad: proteger integridad de anuncios y redes.",
+        permissions_h:"Permisos del dispositivo",
+        perm_network:"Red/Internet: acceder a sitios, reproducir y castear.",
+        perm_storage:"Almacenamiento: importar/exportar listas, caché y configuraciones.",
+        perm_media:"Multimedia: reproducir archivos locales compatibles.",
+        perm_note:"Solicitamos permisos solo cuando son necesarios para la función que usás.",
+        third_h:"Terceros y transferencia",
+        third_cast:"Tecnologías de transmisión: Google Cast (Chromecast), DLNA, AirPlay, Roku, WebOS.",
+        third_ads:"Publicidad: Google AdMob y Wortise (mediación con múltiples redes como Ogury, entre otras).",
+        third_ga:"Analítica: Google Analytics 4.",
+        third_crash:"Estabilidad: Firebase Crashlytics.",
+        third_dns:"Proxy/DNS del usuario: si configurás un DNS (ej. Cloudflare) o proxy propio, el tráfico se rige por la política de ese proveedor.",
+        xfer:"Cuando los proveedores procesan datos fuera de tu país, aplican sus mecanismos de transferencia (p. ej., cláusulas contractuales estándar).",
+        retention_h:"Retención y seguridad",
+        ret_local:"Local: tu contenido (listas/favoritos/historial) permanece en tu dispositivo hasta que lo borres o desinstales.",
+        ret_metrics:"Métricas y fallos: los servicios de terceros retienen datos el tiempo necesario para analítica agregada y diagnóstico (p. ej., Crashlytics típicamente ~90 días).",
+        sec_measures:"Seguridad: aplicamos prácticas estándar; los SDK cifran datos en tránsito (TLS) cuando corresponde.",
+        controls_h:"Tus controles y derechos",
+        ctl_clear:"Podés borrar caché/historial/listas desde la app.",
+        ctl_consent:"En regiones aplicables, podés elegir anuncios personalizados/no personalizados mediante el diálogo de consentimiento.",
+        ctl_contact:"Consultas de privacidad: info@clippy.website.",
+        kids_h:"Menores",
+        kids_p:"Clippy no está dirigida a menores de 13 años (o edad equivalente en tu jurisdicción).",
+        changes_h:"Cambios a esta política",
+        changes_p:"Podemos actualizarla por mejoras o cambios legales y publicaremos la versión vigente con su fecha.",
+        footer:"Esta Política aplica a Clippy en tiendas oficiales. El uso de la app implica su aceptación. Datos de terceros (AdMob, Wortise y redes mediadas, Analytics, Crashlytics) pueden clasificarse como “recopilados y compartidos”, usados para publicidad y analítica, y tratados como “no vinculados” a tu identidad según la configuración del desarrollador y de los SDK."
+      },
+      en: {
+        title:"Privacy Policy",
+        language:"Language",
+        app_name:"App: Clippy – Browser, Player, Cast to TV",
+        last_updated:"Last updated: October 22, 2025",
+        intro_h:"Introduction",
+        intro_p:"This Policy explains how Clippy handles information. Clippy favors local processing on your device and does not require an account. We do not sell your data, nor do we collect your browsing activity or downloads.",
+        note_local:"Note: whenever possible, processing happens locally on your device.",
+        data_h:"What Data We Process",
+        data_local_use:"Local use: playlists, favorites, history and settings are stored on your device only.",
+        data_cast:"TV connection (Cast/DLNA/AirPlay/Roku/WebOS): ephemeral technical data (e.g., IP/network IDs) is used to connect and control playback.",
+        data_ads:"Advertising: AdMob and Wortise mediation (including networks like Ogury and others) may collect device/advertising identifiers, ad interaction data, app/device information, coarse location and anti-fraud signals, depending on configuration and region.",
+        data_analytics:"Analytics (GA4): aggregated metrics like users, sessions, coarse location, browser/device info, and event data to improve the app.",
+        data_crash:"Stability (Crashlytics): crash traces and technical metadata (e.g., Installation IDs) to diagnose issues.",
+        no_sensitive:"Clippy does not collect sensitive categories (health, biometrics, etc.).",
+        legal_h:"Legal Basis & Purposes",
+        legal_core:"Service delivery: perform essential features (play/detect/cast).",
+        legal_analytics:"Legitimate interest / consent: aggregated analytics and improvements.",
+        legal_ads:"Consent (region-dependent): personalized or non-personalized ads; UMP/TCF compliance where applicable.",
+        legal_fraud:"Fraud prevention/security: protect ad integrity and networks.",
+        permissions_h:"Device Permissions",
+        perm_network:"Network/Internet: access sites, play and cast.",
+        perm_storage:"Storage: import/export playlists, cache and settings.",
+        perm_media:"Media: play compatible local files.",
+        perm_note:"Permissions are requested only when needed for the feature you use.",
+        third_h:"Third Parties & Transfers",
+        third_cast:"Casting technologies: Google Cast (Chromecast), DLNA, AirPlay, Roku, WebOS.",
+        third_ads:"Advertising: Google AdMob and Wortise (mediation with multiple networks such as Ogury, among others).",
+        third_ga:"Analytics: Google Analytics 4.",
+        third_crash:"Stability: Firebase Crashlytics.",
+        third_dns:"User-selected DNS/Proxy: if you set DNS (e.g., Cloudflare) or your own proxy, traffic follows that provider’s policy.",
+        xfer:"When vendors process data outside your country, they apply transfer mechanisms (e.g., Standard Contractual Clauses).",
+        retention_h:"Retention & Security",
+        ret_local:"Local: your content (lists/favorites/history) stays on your device until you delete it or uninstall the app.",
+        ret_metrics:"Metrics & crashes: third-party services retain data as long as needed for aggregated analytics and diagnosis (e.g., Crashlytics typically ~90 days).",
+        sec_measures:"Security: we apply standard practices; SDKs encrypt data in transit (TLS) where applicable.",
+        controls_h:"Your Controls & Rights",
+        ctl_clear:"You can clear cache/history/playlists from within the app.",
+        ctl_consent:"In applicable regions, you can choose personalized/non-personalized ads via a consent dialog.",
+        ctl_contact:"Privacy inquiries: info@clippy.website.",
+        kids_h:"Children",
+        kids_p:"Clippy is not directed to children under 13 (or the equivalent age in your jurisdiction).",
+        changes_h:"Changes to This Policy",
+        changes_p:"We may update it for improvements or legal changes and publish the current version with its date.",
+        footer:"This Policy applies to Clippy in official stores. Using the app means you accept it. Third-party data (AdMob, Wortise and mediated networks, Analytics, Crashlytics) may be categorized as “collected and shared”, used for advertising and analytics, and treated as “not linked” to your identity, subject to developer and SDK settings."
+      },
+      pt: {
+        title:"Política de Privacidade",
+        language:"Idioma",
+        app_name:"App: Clippy – Navegador, Player, Transmita para a TV",
+        last_updated:"Última atualização: 22 de outubro de 2025",
+        intro_h:"Introdução",
+        intro_p:"Esta Política explica como o Clippy trata informações. O Clippy prioriza o processamento local no seu dispositivo e não requer conta. Não vendemos seus dados nem coletamos sua navegação ou downloads.",
+        note_local:"Observação: sempre que possível, o processamento ocorre localmente no seu dispositivo.",
+        data_h:"Quais Dados Processamos",
+        data_local_use:"Uso local: listas, favoritos, histórico e ajustes são armazenados apenas no seu dispositivo.",
+        data_cast:"Conexão com a TV (Cast/DLNA/AirPlay/Roku/WebOS): dados técnicos efêmeros (ex.: IP/IDs de rede) são usados para conectar e controlar a reprodução.",
+        data_ads:"Publicidade: AdMob e a mediação da Wortise (incluindo redes como Ogury e outras) podem coletar identificadores do dispositivo/publicidade, dados de interação com anúncios, informações do app/dispositivo, localização aproximada e sinais antifraude, conforme configuração e região.",
+        data_analytics:"Analytics (GA4): métricas agregadas como usuários, sessões, localização aproximada, informações de navegador/dispositivo e eventos para melhorar o app.",
+        data_crash:"Estabilidade (Crashlytics): rastros de falhas e metadados técnicos (ex.: Installation IDs) para diagnosticar problemas.",
+        no_sensitive:"O Clippy não coleta categorias sensíveis (saúde, biométricos etc.).",
+        legal_h:"Base Legal e Finalidades",
+        legal_core:"Prestação do serviço: executar recursos essenciais (reproduzir/detectar/transmitir).",
+        legal_analytics:"Interesse legítimo / consentimento: análises agregadas e melhorias.",
+        legal_ads:"Consentimento (dependente da região): anúncios personalizados ou não personalizados; conformidade com UMP/TCF quando aplicável.",
+        legal_fraud:"Prevenção de fraude/segurança: proteger a integridade dos anúncios e redes.",
+        permissions_h:"Permissões do Dispositivo",
+        perm_network:"Rede/Internet: acessar sites, reproduzir e transmitir.",
+        perm_storage:"Armazenamento: importar/exportar listas, cache e configurações.",
+        perm_media:"Mídia: reproduzir arquivos locais compatíveis.",
+        perm_note:"As permissões são solicitadas apenas quando necessárias para o recurso usado.",
+        third_h:"Terceiros e Transferências",
+        third_cast:"Tecnologias de transmissão: Google Cast (Chromecast), DLNA, AirPlay, Roku, WebOS.",
+        third_ads:"Publicidade: Google AdMob e Wortise (mediação com várias redes, como Ogury, entre outras).",
+        third_ga:"Analytics: Google Analytics 4.",
+        third_crash:"Estabilidade: Firebase Crashlytics.",
+        third_dns:"DNS/Proxy escolhido pelo usuário: se configurar um DNS (ex.: Cloudflare) ou proxy próprio, o tráfego segue a política desse provedor.",
+        xfer:"Quando os fornecedores processam dados fora do seu país, aplicam mecanismos de transferência (ex.: Cláusulas Contratuais Padrão).",
+        retention_h:"Retenção e Segurança",
+        ret_local:"Local: seu conteúdo (listas/favoritos/histórico) permanece no seu dispositivo até você excluir ou desinstalar.",
+        ret_metrics:"Métricas e falhas: serviços de terceiros retêm dados pelo tempo necessário para análises agregadas e diagnóstico (ex.: Crashlytics normalmente ~90 dias).",
+        sec_measures:"Segurança: aplicamos práticas padrão; os SDKs criptografam dados em trânsito (TLS) quando aplicável.",
+        controls_h:"Seus Controles e Direitos",
+        ctl_clear:"Você pode limpar cache/histórico/listas pelo app.",
+        ctl_consent:"Nas regiões aplicáveis, você pode escolher anúncios personalizados/não personalizados via diálogo de consentimento.",
+        ctl_contact:"Dúvidas de privacidade: info@clippy.website.",
+        kids_h:"Menores",
+        kids_p:"O Clippy não é direcionado a menores de 13 anos (ou idade equivalente na sua jurisdição).",
+        changes_h:"Alterações nesta Política",
+        changes_p:"Podemos atualizá-la por melhorias ou mudanças legais e publicar a versão vigente com sua data.",
+        footer:"Esta Política se aplica ao Clippy nas lojas oficiais. Ao usar o app, você a aceita. Dados de terceiros (AdMob, Wortise e redes mediadas, Analytics, Crashlytics) podem ser categorizados como “coletados e compartilhados”, usados para publicidade e análises, e tratados como “não vinculados” à sua identidade, conforme a configuração do desenvolvedor e dos SDKs."
+      }
+    };
+
+    const map = {
+      title: "h1[data-t='title']",
+      language: "label[for='lang']",
+      app_name: "[data-t='app_name']",
+      last_updated: "[data-t='last_updated']",
+      intro_h: "[data-t='intro_h']",
+      intro_p: "[data-t='intro_p']",
+      note_local: ".note[data-t='note_local']",
+      data_h: "[data-t='data_h']",
+      data_local_use: "li[data-t='data_local_use']",
+      data_cast: "li[data-t='data_cast']",
+      data_ads: "li[data-t='data_ads']",
+      data_analytics: "li[data-t='data_analytics']",
+      data_crash: "li[data-t='data_crash']",
+      no_sensitive: "[data-t='no_sensitive']",
+      legal_h: "[data-t='legal_h']",
+      legal_core: "li[data-t='legal_core']",
+      legal_analytics: "li[data-t='legal_analytics']",
+      legal_ads: "li[data-t='legal_ads']",
+      legal_fraud: "li[data-t='legal_fraud']",
+      permissions_h: "[data-t='permissions_h']",
+      perm_network: "li[data-t='perm_network']",
+      perm_storage: "li[data-t='perm_storage']",
+      perm_media: "li[data-t='perm_media']",
+      perm_note: "[data-t='perm_note']",
+      third_h: "[data-t='third_h']",
+      third_cast: "li[data-t='third_cast']",
+      third_ads: "li[data-t='third_ads']",
+      third_ga: "li[data-t='third_ga']",
+      third_crash: "li[data-t='third_crash']",
+      third_dns: "li[data-t='third_dns']",
+      xfer: "[data-t='xfer']",
+      retention_h: "[data-t='retention_h']",
+      ret_local: "li[data-t='ret_local']",
+      ret_metrics: "li[data-t='ret_metrics']",
+      sec_measures: "li[data-t='sec_measures']",
+      controls_h: "[data-t='controls_h']",
+      ctl_clear: "li[data-t='ctl_clear']",
+      ctl_consent: "li[data-t='ctl_consent']",
+      ctl_contact: "li[data-t='ctl_contact']",
+      kids_h: "[data-t='kids_h']",
+      kids_p: "[data-t='kids_p']",
+      changes_h: "[data-t='changes_h']",
+      changes_p: "[data-t='changes_p']",
+      footer: "footer[data-t='footer']"
+    };
+
+    function setLang(lang){
+      const dict = T[lang] || T.es;
+      for (const key in map){
+        const el = document.querySelector(map[key]);
+        if (!el || dict[key] === undefined) continue;
+        if (key === "ctl_contact"){
+          el.innerHTML = dict[key];
+          continue;
+        }
+        if (key === "footer"){
+          el.textContent = dict[key];
+          continue;
+        }
+        el.textContent = dict[key];
+      }
+      // restaura el mail link dentro de ctl_contact
+      const ctl = document.querySelector(map["ctl_contact"]);
+      if (ctl && !ctl.querySelector("a")){
+        const a = document.createElement("a");
+        a.href = "mailto:info@clippy.website"; a.textContent = "info@clippy.website";
+        const text = document.createTextNode(" ");
+        ctl.appendChild(text); ctl.appendChild(a); ctl.appendChild(document.createTextNode("."));
+      }
+    }
+
+    document.getElementById('lang').addEventListener('change', (e)=> setLang(e.target.value));
+    // idioma inicial según <html lang>
+    setLang(document.documentElement.lang || 'es');
+  </script>
+</body>
+</html>
